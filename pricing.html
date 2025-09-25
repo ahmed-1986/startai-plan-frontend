@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang=\"ar\" dir=\"rtl\">
+<head>
+  <meta charset=\"utf-8\">
+  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
+  <title>الأسعار - StartAI Plan</title>
+  <style>
+    body { 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+      line-height: 1.6; 
+      margin: 0; 
+      padding: 20px; 
+      direction: rtl; 
+      text-align: right;
+      background: #f8f9fa;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px; }
+    .plan-card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); position: relative; }
+    .plan-card.featured { border: 3px solid #007bff; }
+    .plan-card.featured::before { content: 'الأكثر شعبية'; position: absolute; top: -15px; right: 20px; background: #007bff; color: white; padding: 5px 15px; border-radius: 15px; font-size: 12px; }
+    h1 { color: #2c3e50; text-align: center; margin-bottom: 10px; }
+    .subtitle { text-align: center; color: #6c757d; margin-bottom: 40px; }
+    .plan-name { font-size: 24px; font-weight: bold; color: #2c3e50; margin-bottom: 10px; }
+    .plan-price { font-size: 36px; font-weight: bold; color: #007bff; margin-bottom: 20px; }
+    .plan-price .currency { font-size: 18px; }
+    .plan-features { list-style: none; padding: 0; margin: 20px 0; }
+    .plan-features li { padding: 8px 0; border-bottom: 1px solid #eee; }
+    .plan-features li:before { content: '✓'; color: #28a745; margin-left: 10px; font-weight: bold; }
+    .plan-features li.disabled { color: #aaa; }
+    .plan-features li.disabled:before { content: '✗'; color: #dc3545; }
+    .btn { display: block; width: 100%; padding: 12px; background: #007bff; color: white; text-decoration: none; border-radius: 5px; text-align: center; margin-top: 20px; border: none; font-size: 16px; cursor: pointer; }
+    .btn:hover { background: #0056b3; }
+    .btn.secondary { background: #6c757d; }
+    .btn.secondary:hover { background: #5a6268; }
+    .back-link { display: inline-block; padding: 10px 20px; background: #6c757d; color: white; text-decoration: none; border-radius: 5px; margin-bottom: 30px; }
+    .back-link:hover { background: #5a6268; }
+  </style>
+</head>
+<body>
+  <div class=\"container\">
+    <a href=\"../index.html\" class=\"back-link\">← العودة للرئيسية</a>
+    
+    <h1>خطط الأسعار</h1>
+    <p class=\"subtitle\">اختر الخطة المناسبة لاحتياجاتك</p>
+    
+    <div class=\"pricing-grid\">
+      <div class=\"plan-card\">
+        <div class=\"plan-name\">المجاني</div>
+        <div class=\"plan-price\">0 <span class=\"currency\">ريال/شهر</span></div>
+        <ul class=\"plan-features\">
+          <li>توليد حتى 10 خطط شهرياً</li>
+          <li>قوالب أساسية (3 قطاعات)</li>
+          <li>تصدير Markdown</li>
+          <li>حفظ حتى 5 مشاريع</li>
+          <li class=\"disabled\">تصدير PDF احترافي</li>
+          <li class=\"disabled\">قوالب متقدمة</li>
+          <li class=\"disabled\">دعم فني مباشر</li>
+        </ul>
+        <button class=\"btn secondary\">الخطة الحالية</button>
+      </div>
+      
+      <div class=\"plan-card featured\">
+        <div class=\"plan-name\">Pro</div>
+        <div class=\"plan-price\">49 <span class=\"currency\">ريال/شهر</span></div>
+        <ul class=\"plan-features\">
+          <li>توليد غير محدود</li>
+          <li>جميع القوالب (6+ قطاعات)</li>
+          <li>تصدير Markdown و PDF</li>
+          <li>حفظ غير محدود</li>
+          <li>PDF بدون علامة مائية</li>
+          <li>قوالب متقدمة ومخصصة</li>
+          <li>دعم فني عبر البريد</li>
+          <li>تحليلات ومقاييس</li>
+        </ul>
+        <button class=\"btn\">ترقية الآن</button>
+      </div>
+      
+      <div class=\"plan-card\">
+        <div class=\"plan-name\">Enterprise</div>
+        <div class=\"plan-price\">تواصل معنا</div>
+        <ul class=\"plan-features\">
+          <li>جميع مميزات Pro</li>
+          <li>API مخصص</li>
+          <li>قوالب حسب الطلب</li>
+          <li>تدريب فريق العمل</li>
+          <li>دعم فني مباشر 24/7</li>
+          <li>تخصيص كامل للواجهة</li>
+          <li>تقارير تفصيلية</li>
+          <li>SLA مضمون</li>
+        </ul>
+        <button class=\"btn\">تواصل معنا</button>
+      </div>
+    </div>
+    
+    <div style=\"text-align: center; margin-top: 50px; padding: 30px; background: white; border-radius: 10px;\">
+      <h3>لديك أسئلة حول الأسعار؟</h3>
+      <p>تواصل معنا وسنساعدك في اختيار الخطة المناسبة لك</p>
+      <a href=\"contact.html\" class=\"btn\" style=\"display: inline-block; width: auto; padding: 10px 30px;\">تواصل معنا</a>
+    </div>
+  </div>
+</body>
+</html>

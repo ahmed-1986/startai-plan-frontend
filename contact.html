@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang=\"ar\" dir=\"rtl\">
+<head>
+  <meta charset=\"utf-8\">
+  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
+  <title>اتصل بنا - StartAI Plan</title>
+  <style>
+    body { 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+      line-height: 1.6; 
+      margin: 0; 
+      padding: 20px; 
+      direction: rtl; 
+      text-align: right;
+      background: #f8f9fa;
+    }
+    .container { max-width: 800px; margin: 0 auto; background: white; padding: 40px; border-radius: 8px; }
+    h1 { color: #2c3e50; border-bottom: 3px solid #3498db; padding-bottom: 10px; text-align: center; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 30px; }
+    .contact-info h3 { color: #34495e; margin-bottom: 20px; }
+    .contact-item { margin-bottom: 20px; padding: 15px; background: #f8f9fa; border-radius: 5px; }
+    .contact-item strong { color: #2c3e50; }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; margin-bottom: 5px; font-weight: bold; color: #2c3e50; }
+    .form-group input, .form-group textarea { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px; }
+    .form-group textarea { height: 120px; resize: vertical; }
+    .btn { display: inline-block; padding: 12px 30px; background: #007bff; color: white; text-decoration: none; border-radius: 5px; border: none; font-size: 16px; cursor: pointer; }
+    .btn:hover { background: #0056b3; }
+    .back-link { display: inline-block; padding: 10px 20px; background: #6c757d; color: white; text-decoration: none; border-radius: 5px; margin-bottom: 30px; }
+    .back-link:hover { background: #5a6268; }
+    .social-links { margin-top: 20px; }
+    .social-links a { display: inline-block; margin-left: 15px; color: #007bff; text-decoration: none; }
+    .social-links a:hover { text-decoration: underline; }
+    @media (max-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class=\"container\">
+    <a href=\"../index.html\" class=\"back-link\">← العودة للرئيسية</a>
+    
+    <h1>اتصل بنا</h1>
+    
+    <div class=\"contact-grid\">
+      <div class=\"contact-info\">
+        <h3>معلومات التواصل</h3>
+        
+        <div class=\"contact-item\">
+          <strong>📧 البريد الإلكتروني</strong><br>
+          info@startaiplan.com<br>
+          support@startaiplan.com
+        </div>
+        
+        <div class=\"contact-item\">
+          <strong>📱 الهاتف</strong><br>
+          +966 50 123 4567<br>
+          +966 11 123 4567
+        </div>
+        
+        <div class=\"contact-item\">
+          <strong>📍 العنوان</strong><br>
+          الرياض، المملكة العربية السعودية<br>
+          طريق الملك فهد، برج الأعمال
+        </div>
+        
+        <div class=\"contact-item\">
+          <strong>🕒 ساعات العمل</strong><br>
+          الأحد - الخميس: 9:00 ص - 6:00 م<br>
+          الجمعة - السبت: مغلق
+        </div>
+        
+        <div class=\"social-links\">
+          <h4>تابعنا على:</h4>
+          <a href=\"#\">تويتر</a>
+          <a href=\"#\">لينكد إن</a>
+          <a href=\"#\">انستغرام</a>
+          <a href=\"#\">يوتيوب</a>
+        </div>
+      </div>
+      
+      <div class=\"contact-form\">
+        <h3>أرسل لنا رسالة</h3>
+        <form>
+          <div class=\"form-group\">
+            <label for=\"name\">الاسم الكامل</label>
+            <input type=\"text\" id=\"name\" name=\"name\" required>
+          </div>
+          
+          <div class=\"form-group\">
+            <label for=\"email\">البريد الإلكتروني</label>
+            <input type=\"email\" id=\"email\" name=\"email\" required>
+          </div>
+          
+          <div class=\"form-group\">
+            <label for=\"subject\">الموضوع</label>
+            <input type=\"text\" id=\"subject\" name=\"subject\" required>
+          </div>
+          
+          <div class=\"form-group\">
+            <label for=\"message\">الرسالة</label>
+            <textarea id=\"message\" name=\"message\" required placeholder=\"اكتب رسالتك هنا...\"></textarea>
+          </div>
+          
+          <button type=\"submit\" class=\"btn\">إرسال الرسالة</button>
+        </form>
+      </div>
+    </div>
+    
+    <div style=\"text-align: center; margin-top: 40px; padding: 20px; background: #e9f4ff; border-radius: 8px;\">
+      <h4>💡 هل تحتاج مساعدة فورية؟</h4>
+      <p>تحقق من <a href=\"#\" style=\"color: #007bff;\">الأسئلة الشائعة</a> أو <a href=\"#\" style=\"color: #007bff;\">دليل المستخدم</a> للحصول على إجابات سريعة</p>
+    </div>
+  </div>
+</body>
+</html>
